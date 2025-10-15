@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dan Marco</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-blue-50 to-indigo-100 min-h-full font-sans">
+    <div class="container mx-auto px-6 py-12">
+        <!-- Header Section -->
+        <header class="text-center mb-16">
+            <h1 class="text-5xl font-bold text-gray-800 mb-4">Dan Marco</h1>
+            <p class="text-xl text-gray-600 max-w-2xl mx-auto">Welcome to my personal space on the web</p>
+        </header>
+
+        <!-- Main Content -->
+        <main class="max-w-4xl mx-auto">
+            <!-- About Section -->
+            <section class="bg-white rounded-lg shadow-lg p-8 mb-8">
+                <h2 class="text-3xl font-semibold text-gray-800 mb-6">About Me</h2>
+                <p class="text-gray-600 leading-relaxed mb-4">
+                    Hello! I'm Dan Marco, and this is my corner of the internet. I'm passionate about creating meaningful connections and sharing experiences that matter.
+                </p>
+                <p class="text-gray-600 leading-relaxed">
+                    Whether you're here to learn more about my work, connect with me, or just browsing around, I'm glad you stopped by.
+                </p>
+            </section>
+
+            <!-- Contact Section -->
+            <section class="bg-white rounded-lg shadow-lg p-8">
+                <h2 class="text-3xl font-semibold text-gray-800 mb-6">Get In Touch</h2>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="space-y-4">
+                        <p class="text-gray-600">
+                            I'd love to hear from you! Feel free to reach out through any of the channels below.
+                        </p>
+                        <div class="space-y-2">
+                            <div class="flex items-center space-x-3">
+                                <span class="text-blue-600">📧</span>
+                                <span class="text-gray-700">hello@danmarco.com</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <span class="text-blue-600">📱</span>
+                                <span class="text-gray-700">+1 (555) 123-4567</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <span class="text-blue-600">🌐</span>
+                                <span class="text-gray-700">LinkedIn: /in/danmarco</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-gray-50 rounded-lg p-6">
+                        <h3 class="text-lg font-semibold text-gray-800 mb-4">Quick Message</h3>
+                        <form class="space-y-4" onsubmit="handleSubmit(event)">
+                            <input 
+                                type="text" 
+                                placeholder="Your Name" 
+                                class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                                required
+                            >
+                            <input 
+                                type="email" 
+                                placeholder="Your Email" 
+                                class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                                required
+                            >
+                            <textarea 
+                                placeholder="Your Message" 
+                                rows="3" 
+                                class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent resize-none"
+                                required
+                            ></textarea>
+                            <button 
+                                type="submit" 
+                                class="w-full bg-blue-600 text-white py-2 px-4 rounded-lg hover:bg-blue-700 transition duration-200 font-medium"
+                            >
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="text-center mt-16 text-gray-500">
+            <p>&copy; 2024 Dan Marco. Thanks for visiting!</p>
+        </footer>
+    </div>
+
+    <script>
+        function handleSubmit(event) {
+            event.preventDefault();
+            
+            // Get form elements
+            const form = event.target;
+            const name = form.querySelector('input[type="text"]').value;
+            const email = form.querySelector('input[type="email"]').value;
+            const message = form.querySelector('textarea').value;
+            
+            // Show success message
+            const button = form.querySelector('button');
+            const originalText = button.textContent;
+            button.textContent = 'Message Sent! ✓';
+            button.style.backgroundColor = '#10b981';
+            
+            // Reset form after 2 seconds
+            setTimeout(() => {
+                form.reset();
+                button.textContent = originalText;
+                button.style.backgroundColor = '';
+            }, 2000);
+        }
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'98ca8eb1857d09bc',t:'MTc2MDE0NTg2MS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
